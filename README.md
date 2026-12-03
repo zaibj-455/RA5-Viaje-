@@ -203,7 +203,19 @@ Com es pot veure ya la tenim activada de l’altra practica.
 
 
 ## 3. Llista de Proves
-<img width="659" height="432" alt="image" src="https://github.com/user-attachments/assets/f1afa766-081c-4a10-8e9c-4439e87f52e2" />
+
+| Prova | Si o no |
+|---|---|
+| El calendari està creat correctament | Si |
+| Convidat | Si |
+| Recordatori | Si |
+| Calendari | Si |
+| Tasques | Si |
+| L'hi arriba la invitació al company i ha respost | Si |
+| Apareixen 7 dies de viatge | Si |
+| Repetició de l'esdeveniment fins al final | Si |
+| Es mencionen les activitats que es faran cada dia | Si |
+| El company pot consultar les activitats | Si |
 
 
 
