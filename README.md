@@ -86,6 +86,19 @@ Això ho estic veient desde el compte de l'institut, que és el missatge origina
 - DMARC: indica que el correu compleix les normes d'autenticació.
   
 ## 5. Proves del Correu
+
+| Proves del correu | Funciona o no? |
+|---|---|
+| Enviar un correu | Si |
+| Rebre un correu | Si |
+| Respondre un correu | Si |
+| Crear Filtres | Si |
+| Aplicar Etiquetes | Si |
+| Comprovar filtres | Si |
+| Activar resposta automàtica | Si |
+| Enviar correo per comprovar la resposta automàtica | Si |
+| Rebre la resposta automàtica | Si |
+| Comprovar el funcionament en general | Si |
 <img width="1062" height="644" alt="image" src="https://github.com/user-attachments/assets/443f44ba-e852-46cc-a3c7-bb05431cb013" />
 
 ### Resposta automatica:
