@@ -99,7 +99,6 @@ Això ho estic veient desde el compte de l'institut, que és el missatge origina
 | Enviar correo per comprovar la resposta automàtica | Si |
 | Rebre la resposta automàtica | Si |
 | Comprovar el funcionament en general | Si |
-<img width="1062" height="644" alt="image" src="https://github.com/user-attachments/assets/443f44ba-e852-46cc-a3c7-bb05431cb013" />
 
 ### Resposta automatica:
 <img width="1214" height="550" alt="image" src="https://github.com/user-attachments/assets/6bd6a636-d208-4410-b846-9a38a4ed9472" />
