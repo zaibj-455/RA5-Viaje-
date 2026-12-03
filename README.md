@@ -63,8 +63,13 @@ He comprovat la configuració del correu. Es mostra la configuració d'accés IM
 
 ### Taula de paràmetres:
 ---
-<img width="1202" height="434" alt="image" src="https://github.com/user-attachments/assets/773ffe12-5e09-4aae-9e0d-8ca2167f737d" />
-
+| Paràmetres | Resultats |
+|---|---|
+| Servei | IMAP |
+| Estado en Gmail personal | Sempre activat |
+| Acceso desde otros clientes | Permet mitjançant OAuth |
+| Seguretat | Autenticació segura |
+| Administrador | Pot aplica restriccions en comptes educatius |
 
 ## 2.- Enviar un missatge amb l’etiqueta
 
